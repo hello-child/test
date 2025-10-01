@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌈 3학년 [반 이름] 꿈자람 교실</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Square+Neo:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 스타일 및 글꼴 설정 */
+        body {
+            font-family: 'Nanum Square Neo', sans-serif;
+            background-color: #f4f6f9; /* 아주 연한 배경색 */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* 컨테이너: 최대 너비를 설정하여 깔끔함 유지 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 헤더 (상단 로고/제목 영역) */
+        header {
+            background-color: #5d9cec; /* 메인 색상: 밝은 하늘색 */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-weight: 700;
+            font-size: 2.5em;
+        }
+
+        /* 내비게이션 바 (메뉴) */
+        nav {
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: #5d9cec; /* 메뉴 링크 색상 */
+            font-weight: 700;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            background-color: #5d9cec;
+            color: white;
+        }
+
+        /* 메인 콘텐츠 레이아웃 (그리드) */
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr; /* 콘텐츠: 사이드바 = 2:1 비율 */
+            gap: 30px;
+        }
+
+        /* 섹션 스타일 */
+        .section-box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .section-box h2 {
+            color: #ff9f43; /* 포인트 색상: 주황색 */
+            border-bottom: 3px solid #ff9f43;
+            padding-bottom: 5px;
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        /* 공지 목록 스타일 */
+        .notice-list li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+            border-left: 3px solid #c8d6e5;
+        }
+        
+        .notice-list a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        /* 오늘의 일정 */
+        .schedule {
+            background-color: #e6f0ff; /* 일정 배경색 */
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .schedule h3 {
+            color: #4a69bd;
+            margin-top: 0;
+        }
+        
+        /* 오늘의 한 마디 (선생님 말씀) */
+        .message-box {
+            background-color: #fff1c9; /* 노랑색 계열 */
+            border: 1px dashed #ffbe76;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* 푸터 (하단 정보) */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 0.9em;
+        }
+
+        /* 반응형 디자인 */
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr; /* 모바일에서는 1열로 변경 */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🌈 3학년 [반 이름] 꿈자람 교실</h1>
+            <p>함께 성장하는 즐거운 배움터!</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home" class="active">🏠 홈</a></li>
+                <li><a href="#notice">🔔 알림/소식</a></li>
+                <li><a href="#data">📚 학습 자료실</a></li>
+                <li><a href="#album">🤝 우리 반 앨범</a></li>
+                <li><a href="#intro">🍎 우리 반 소개</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container main-content">
+        <main>
+            <section id="home" class="section-box">
+                <h2>🔔 주요 공지 사항</h2>
+                <ul class="notice-list">
+                    <li><a href="#">**[필독]** 10월 주간 학습 안내 및 준비물</a></li>
+                    <li><a href="#">10월 15일 현장 체험 학습 신청 안내</a></li>
+                    <li><a href="#">[급식] 10월 식단표 다운로드</a></li>
+                </ul>
+            </section>
+
+            <section id="data" class="section-box">
+                <h2>📚 학습 자료 바로가기</h2>
+                <p>이번 주 학습 내용 복습 및 심화 자료를 다운로드하거나 링크를 통해 접속하세요.</p>
+                <div style="display: flex; gap: 15px; margin-top: 20px;">
+                    <a href="#" style="background-color: #ff9f43; color: white; padding: 10px 15px; border-radius: 5px; text-decoration: none; font-weight: 700;">수학 자료</a>
+                    <a href="#" style="background-color: #5d9cec; color: white; padding: 10px 15px; border-radius: 5px; text-decoration: none; font-weight: 700;">국어 자료</a>
+                    <a href="#" style="background-color: #8c7ae6; color: white; padding: 10px 15px; border-radius: 5px; text-decoration: none; font-weight: 700;">온라인 학습터</a>
+                </div>
+            </section>
+        </main>
+        
+        <aside>
+            <div class="section-box schedule">
+                <h3>🗓️ 오늘의 일정</h3>
+                <p id="today-date"></p>
+                <p style="font-size: 1.2em; font-weight: 700; color: #d63031;">수학 단원 평가 (2단원)</p>
+                <p>미술: 준비물 (크레파스, 도화지)</p>
+            </div>
+
+            <div class="section-box message-box">
+                <h2>💌 선생님 말씀</h2>
+                <p style="margin-top: 10px;">
+                    "오늘도 우리 꿈자람 친구들 덕분에 교실에 웃음꽃이 활짝 피었어! 열심히 참여해줘서 고마워. 집에 가서도 오늘 배운 것 꼭 복습하기! 😄"
+                </p>
+                <p style="text-align: right; font-size: 0.9em; color: #777;">- [선생님 이름] 드림</p>
+            </div>
+            
+            <div class="section-box">
+                <h2>📞 상담 및 연락</h2>
+                <p>선생님 연락처: 010-xxxx-xxxx</p>
+                <p>상담 가능 시간: 매일 14:30 ~ 16:00</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Copyright © 2025 3학년 [반 이름] 꿈자람 교실. All Rights Reserved.</p>
+            <p>Made with ❤️ by [선생님 이름]</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('today-date').innerText = new Date().toLocaleDateString('ko-KR', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            weekday: 'long'
+        });
+    </script>
+
+</body>
+</html>
